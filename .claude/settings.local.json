@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python places_api.py)",
+      "PowerShell(python places_api.py)"
+    ]
+  }
+}
